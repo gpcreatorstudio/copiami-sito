@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copiami – Stampe e copisteria a Parma</title>
+<meta name="description" content="Copiami, Via Volturno 50, Parma – A new concept in printing. Fotocopie, stampe, tesi di laurea pronte in poche ore, rilegature, foto, arte e abbigliamento personalizzato.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="canonical" href="https://copiami.store/">
+<meta name="theme-color" content="#0C0D88">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Copiami – Stampe e copisteria a Parma">
+<meta property="og:description" content="Fotocopie, stampe, tesi pronte in poche ore, rilegature, foto, arte e abbigliamento personalizzato. Via Volturno 50, Parma.">
+<meta property="og:url" content="https://copiami.store/">
+<meta property="og:image" content="https://copiami.store/img/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Copiami","description":"Copisteria e centro stampa: fotocopie, stampe, tesi di laurea, rilegature, foto, arte e abbigliamento personalizzato.","url":"https://copiami.store/","image":"https://copiami.store/img/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Via Volturno, 50","postalCode":"43125","addressLocality":"Parma","addressRegion":"PR","addressCountry":"IT"},"email":"info@copiami.store","sameAs":["https://www.instagram.com/copiamistore/","https://shop.copiami.store"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: allegro, diretto, da negozio di quartiere che stampa bene e in fretta
+   IDEA: il sito si comporta come il loro carosello Instagram, pagina per pagina
+   PICTURE: i prodotti reali su fondo blu, con titoloni lime come nei post
+   COLOUR and TYPE: blu Copiami #0C0D88 dominante, bianco di supporto, bianco anche come accento; Bebas Neue + Montserrat
+   LAYOUT: bande blu a tutta larghezza, servizi a schede alternate, banda lime per le tesi, contatti in fondo */
+:root{color-scheme:light dark;--blu:#0C0D88;--blu2:#090a6c;--lime:#ffffff;--bianco:#fff;--soft:rgba(255,255,255,.72);--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--blu);color:var(--bianco);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.big{font-family:"Bebas Neue","Arial Narrow",Impact,sans-serif;font-weight:400;color:var(--lime);line-height:.86;letter-spacing:.005em;margin:0}
+h2.big{font-size:clamp(64px,11vw,150px)}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:58ch;font-weight:300}
+.list{list-style:none;margin:0 0 14px;padding:0;text-transform:uppercase;font-weight:300;font-size:clamp(15px,1.4vw,19px);line-height:1.35;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--lime);color:var(--blu);font-weight:700;text-decoration:none;border:2px solid var(--lime);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--bianco);border-color:var(--line)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(12,13,136,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{flex:none}
+.wm{width:clamp(150px,16vw,190px);height:auto;aspect-ratio:113/30.5;display:block}
+footer .wm{width:150px}
+.word{line-height:1}
+.word b{display:block;font-weight:600;font-size:22px;letter-spacing:.06em}
+.word small{display:block;font-size:8.5px;letter-spacing:.16em;color:var(--soft);margin-top:3px}
+.menu{display:flex;gap:4px 22px;flex-wrap:wrap;align-items:center}
+.menu a{text-decoration:none;font-size:14px;font-weight:500;padding:10px 0}
+.menu a:hover{color:var(--lime)}
+.menu .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media(max-width:760px){.menu a:not(.btn){display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero .smile{width:clamp(70px,8vw,96px);margin-bottom:28px}
+.hero h1{font-size:clamp(76px,12.5vw,176px)}
+.hero h1 span{display:block;color:var(--bianco)}
+.hero .lead{margin:26px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stack-pic{position:relative;aspect-ratio:1/1.02}
+.stack-pic img{position:absolute;border-radius:6px}
+.p1{width:78%;right:0;top:0}
+.p2{width:62%;left:0;bottom:4%;animation:float 6s ease-in-out infinite}
+.p3{width:44%;right:2%;bottom:0;animation:float 6s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.p2,.p3{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.stack-pic{max-width:520px;width:100%;margin:0 auto}}
+
+/* ticker */
+.ticker{background:var(--lime);color:var(--blu);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:"Bebas Neue","Arial Narrow",Impact,sans-serif;font-size:clamp(26px,3vw,38px)}
+.ticker div{display:inline-block;animation:run 32s linear infinite}
+.ticker span{margin:0 22px}
+.ticker i{display:inline-block;width:.78em;height:.78em;vertical-align:-.04em;background:url('img/smile-blu.png') center/contain no-repeat}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+
+/* servizi */
+.intro{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,72px)}
+.intro .lead{margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--blu2);border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .25s}
+.card:hover{border-color:var(--lime)}
+.card .pic{aspect-ratio:4/3;display:grid;place-items:center;margin:-26px -26px 22px;background:var(--blu)}
+.card .pic{position:relative}
+.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.card .pic svg{width:72%;height:auto}
+.card h3{font-family:"Bebas Neue","Arial Narrow",Impact,sans-serif;font-weight:400;color:var(--lime);font-size:clamp(56px,6vw,82px);line-height:.85;margin:auto 0 0}
+.card .more{color:var(--lime);font-weight:600;font-size:14px;text-decoration:none;margin:0 0 14px;align-self:flex-start;padding:6px 0}
+.card .more:hover{text-decoration:underline}
+.card p{margin:0 0 16px;color:var(--soft);font-size:15px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* tesi */
+.tesi{background:var(--lime);color:var(--blu)}
+.tesi-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.tesi .big{color:var(--blu)}
+.tesi .lead{color:var(--blu);opacity:.85;font-weight:400}
+.tesi .pic{background:var(--blu);border-radius:22px;padding:clamp(14px,3vw,32px)}
+.checks{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:10px;font-weight:600}
+.checks li{display:flex;gap:12px;align-items:center}
+.checks li::before{content:"";width:22px;height:22px;flex:none;border-radius:50%;background:var(--blu) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.tesi .btn{background:var(--blu);color:var(--lime);border-color:var(--blu)}
+@media(max-width:820px){.tesi-in{grid-template-columns:1fr}}
+
+/* come funziona */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(32px,4vw,56px)}
+.step{border-top:2px solid var(--lime);padding-top:20px}
+.step .n{font-family:"Bebas Neue","Arial Narrow",Impact,sans-serif;font-size:64px;line-height:1;color:var(--lime)}
+.step h3{margin:6px 0 8px;font-size:20px;font-weight:600}
+.step p{margin:0;color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+/* contatti */
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.info{background:var(--blu2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;gap:20px}
+.info dt{font-size:13px;color:var(--lime);font-weight:600;margin-bottom:2px}
+.info dd{margin:0;font-size:17px}
+.info dl{margin:0;display:grid;gap:18px}
+.note{font-size:13px;color:var(--soft)}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:13px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Principale">
+    <a class="logo" href="#top" aria-label="Copiami, torna su">
+      <svg class="wm" viewBox="23.5 64.5 113 30.5" aria-hidden="true"><g fill="#fff"><g>
+    <polygon points="85.13 84.08 82.04 84.1 82.27 81.77 82.26 68.38 82.03 66.01 85.14 66.01 84.92 68.17 84.91 81.36 85.13 84.08"/>
+    <g>
+      <path d="M92.27,80.78l3.32-3.38c.4-.4.76-.83,1.23-1.12.59-.37,1.39-.38,1.89.1l1.3,1.26c-.75.05-1.3.27-1.86.68-1.92,1.38-3.14,3.57-5.28,5.05-1.13.78-2.5.99-3.71.32-.81-.45-1.25-1.31-1.33-2.25-.22-2.31,1.51-5.03,2.87-7s2.65-4,3.74-6.18c.33-.75.57-1.43.75-2.25h3.07s6.56,15.74,6.56,15.74l1.17,2.34h-3.07s-6.63-15.89-6.63-15.89l-.86-1.73c-.42,1.34-.83,2.48-1.49,3.62l-2.49,4.27c-1.09,1.88-2.6,4.34-2.38,6.37.08.74.67,1.21,1.41,1.05.65-.14,1.3-.47,1.81-.99Z"/>
+      <g>
+        <path d="M126.15,82.15l-2.99-15.37-5.43,17.12-5.43-17.12-2.49,12.95c-.21,1.49-.1,2.83.22,4.36h-1.65s.83-3.11.83-3.11l2.89-14.96h2.66s4.13,13.24,4.13,13.24l4.14-13.24h2.65s3.02,15.61,3.02,15.61l.67,2.47h-3.09s-.13-1.94-.13-1.94Z"/>
+        <polygon points="134.86 84.09 131.75 84.09 131.98 81.67 131.99 69.09 131.75 66.01 134.87 66.01 134.62 68.38 134.63 81.57 134.86 84.09"/>
+      </g>
+    </g>
+    <g>
+      <path d="M75.33,73.93c1.51-.79,1.85-3.18,1.35-4.99-.28-1-.96-1.68-1.9-2.11-.72-.24-1.5-.45-2.29-.45l-4.45-.02v14.79s.23,2.94.23,2.94h-3.1s.21-2.53.21-2.53v-12.98s-.22-2.58-.22-2.58h9.53c1.01.01,1.98.31,2.82.76,1.48.78,2.24,2.22,2.24,3.86s-.76,2.95-2.21,3.69c-.93.48-1.96.69-2.99,1l-2.66.81c-.87.26-1.49.87-2.03,1.61.12-.72.63-1.14,1.15-1.57l2.5-1.28,1.81-.94Z"/>
+      <g>
+        <path d="M32.47,68.21c-2.42-.34-5.01-.13-5.43,2.48-.36,2.18-.09,4.41.94,6.41,1.69,3.24,5.22,5.17,8.84,4.82,2.7-.26,4.92-1.91,5.95-4.38.06-.13.25-.22.41-.16-1.25,3.64-4.06,6.21-7.92,6.66-5.5.63-10.23-3.69-10.13-9.15.1-5.44,4.87-9.51,10.37-8.82l4.76.41c1,.09,1.92-.07,2.91-.38l-.65,1.96c-.23.7-.79,1.11-1.57,1.12-1.15.02-2.3-.09-3.46-.26l-5.03-.71Z"/>
+        <g>
+          <path d="M62.91,75.05c0,4.99-4.05,9.04-9.04,9.04s-9.04-4.05-9.04-9.04,4.05-9.04,9.04-9.04,9.04,4.05,9.04,9.04ZM56.2,83.03c2.21-.08,3.93-1.47,4.57-3.49,1.69-5.32-3.18-12.26-8.81-12.47-2.24-.08-4.16,1.17-4.92,3.26-.48,1.31-.54,2.66-.27,4.07.62,3.22,2.65,6.04,5.51,7.64,1.21.68,2.48,1.04,3.91.99Z"/>
+          <path d="M52.09,77.35c.79,1.09,1.73,1.86,2.95,2.13,1.31.29,2.44-.5,2.6-1.83.14-1.2-.21-2.32-.93-3.36l.49-.42c.81,1.17,1.26,2.48,1.07,3.88-.24,1.7-1.72,2.71-3.39,2.34-1.38-.31-2.49-1.18-3.32-2.38l.54-.35Z"/>
+          <path d="M52.85,70.87c.6-.38,2.06,1.67,1.56,1.98-.61.38-2.08-1.65-1.56-1.98Z"/>
+          <path d="M50.41,72.87c.99.55,1.46,1.71,1.14,1.92-.46.31-1.77-1.05-1.59-1.82.02-.1.35-.16.44-.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g>
+    <path d="M25.15,94.01l2.29-4.2h.52l2.29,4.2h-.56l-2.11-3.94h.21l-2.11,3.94h-.55ZM26.05,92.89l.16-.36h2.92l.16.36h-3.23Z"/>
+    <path d="M32.96,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M38.79,94.01v-4.2h3.44v.38h-2.91v3.43h3.02v.38h-3.55ZM39.26,92.07v-.38h2.65v.38h-2.65Z"/>
+    <path d="M44.64,94.01l-1.69-4.2h.54l1.58,3.95h-.27l1.63-3.95h.49l1.61,3.95h-.26l1.6-3.95h.51l-1.69,4.2h-.56l-1.54-3.75h.14l-1.55,3.75h-.55Z"/>
+    <path d="M55.52,94.05c-.38,0-.73-.05-1.05-.16-.32-.11-.6-.25-.83-.45-.23-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.49.55-.68c.24-.19.51-.34.83-.45.32-.11.67-.16,1.05-.16s.7.05,1.02.15c.32.1.59.25.81.46l-.34.28c-.21-.18-.43-.3-.68-.38-.25-.08-.52-.12-.8-.12-.3,0-.58.04-.84.13s-.48.21-.67.37-.34.34-.45.55-.16.44-.16.69.05.48.16.69.26.39.45.55c.19.16.42.28.67.37s.54.13.84.13.55-.04.8-.12c.25-.08.48-.21.68-.38l.34.28c-.22.2-.49.36-.81.46-.32.1-.66.16-1.03.16Z"/>
+    <path d="M60.36,94.05c-.38,0-.73-.05-1.05-.16-.32-.11-.6-.26-.84-.45-.24-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.48.55-.68.51-.34.83-.45c.32-.11.67-.16,1.05-.16s.73.05,1.05.16c.32.11.6.25.83.45.24.19.42.42.55.68s.2.54.2.85-.07.59-.2.85-.32.49-.55.68c-.24.19-.51.34-.83.45-.32.11-.67.16-1.05.16ZM60.36,93.65c.3,0,.58-.04.83-.13.26-.09.48-.21.67-.37.19-.16.34-.34.44-.55s.16-.44.16-.69-.05-.48-.16-.69-.25-.39-.44-.55c-.19-.16-.41-.28-.67-.37-.26-.09-.53-.13-.83-.13s-.58.04-.84.13c-.26.09-.48.21-.67.37-.19.16-.34.34-.44.55s-.16.44-.16.69.05.48.16.69.25.4.44.55c.19.16.42.28.67.37.26.09.54.13.84.13Z"/>
+    <path d="M64.18,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M72.18,94.05c-.38,0-.73-.05-1.05-.16-.32-.11-.6-.25-.83-.45-.23-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.49.55-.68c.24-.19.51-.34.83-.45.32-.11.67-.16,1.05-.16s.7.05,1.02.15c.32.1.59.25.81.46l-.34.28c-.21-.18-.43-.3-.68-.38-.25-.08-.52-.12-.8-.12-.3,0-.58.04-.84.13s-.48.21-.67.37-.34.34-.45.55-.16.44-.16.69.05.48.16.69.26.39.45.55c.19.16.42.28.67.37s.54.13.84.13.55-.04.8-.12c.25-.08.48-.21.68-.38l.34.28c-.22.2-.49.36-.81.46-.32.1-.66.16-1.03.16Z"/>
+    <path d="M75.08,94.01v-4.2h3.44v.38h-2.91v3.43h3.02v.38h-3.55ZM75.55,92.07v-.38h2.65v.38h-2.65Z"/>
+    <path d="M79.87,94.01v-4.2h1.88c.42,0,.79.06,1.1.17.31.11.54.28.71.49.17.21.25.47.25.78s-.08.55-.25.76c-.16.21-.4.38-.71.5s-.67.17-1.1.17h-1.58l.24-.21v1.54h-.53ZM80.4,92.51l-.24-.22h1.57c.5,0,.88-.09,1.14-.27.26-.18.39-.44.39-.77s-.13-.6-.39-.78c-.26-.18-.64-.28-1.14-.28h-1.57l.24-.21v2.53Z"/>
+    <path d="M85.71,94.01v-3.82h-1.76v-.38h4.05v.38h-1.76v3.82h-.53Z"/>
+    <path d="M90.73,94.01v-4.2h.53v4.2h-.53Z"/>
+    <path d="M92.89,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M100.59,94.01v-4.2h1.88c.42,0,.79.06,1.1.17.31.11.54.28.71.49.17.21.25.47.25.78s-.08.55-.25.76c-.16.21-.4.38-.71.5s-.67.17-1.1.17h-1.58l.24-.21v1.54h-.53ZM101.12,92.51l-.24-.22h1.57c.5,0,.88-.09,1.14-.27.26-.18.39-.44.39-.77s-.13-.6-.39-.78c-.26-.18-.64-.28-1.14-.28h-1.57l.24-.21v2.53Z"/>
+    <path d="M105.66,94.01v-4.2h1.88c.63,0,1.13.13,1.5.38.37.25.55.61.55,1.06,0,.3-.08.55-.25.76-.16.21-.4.38-.71.49s-.67.17-1.1.17h-1.58l.24-.2v1.54h-.53ZM106.19,92.51l-.24-.21h1.57c.5,0,.88-.09,1.14-.28.26-.18.39-.44.39-.77s-.13-.6-.39-.78c-.26-.18-.64-.28-1.14-.28h-1.57l.24-.21v2.53ZM109.08,94.01l-1.29-1.52h.57l1.3,1.52h-.58Z"/>
+    <path d="M110.84,94.01v-4.2h.53v4.2h-.53Z"/>
+    <path d="M113,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M119.8,94.01v-3.82h-1.76v-.38h4.05v.38h-1.76v3.82h-.53Z"/>
+    <path d="M122.93,94.01v-4.2h.53v4.2h-.53Z"/>
+    <path d="M125.1,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M133.12,94.05c-.38,0-.73-.05-1.06-.16-.32-.11-.6-.25-.84-.45-.24-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.49.55-.68c.24-.19.52-.34.84-.45.32-.11.67-.16,1.06-.16s.73.05,1.05.15c.32.1.59.25.81.46l-.33.28c-.21-.18-.44-.3-.7-.38-.25-.08-.53-.11-.82-.11-.31,0-.6.04-.86.13-.26.09-.49.21-.68.37s-.34.34-.45.55-.16.44-.16.69.05.48.16.69.26.4.45.55c.19.16.42.28.68.37.26.09.54.13.85.13.29,0,.56-.04.81-.11.26-.07.49-.19.71-.37l.3.34c-.24.18-.52.31-.84.4-.32.09-.65.13-1,.13ZM134.96,93.51l-.51-.05v-1.55h.51v1.6Z"/>
+  </g></g></svg>
+    </a>
+    <div class="menu">
+      <a href="#servizi">Servizi</a>
+      <a href="#tesi">Tesi</a>
+      <a href="#come">Come funziona</a>
+      <a href="https://shop.copiami.store" target="_blank" rel="noopener">Shop</a>
+      <a class="btn" href="#contatti">Contattaci</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="band">
+    <div class="wrap hero">
+      <div>
+        <img class="smile" src="img/smile.png" alt="" width="96" height="96">
+        <h1 class="big">Stampiamo<span>col sorriso.</span></h1>
+        <p class="lead">Copiami è il punto stampa che ti risolve la giornata: fotocopie, biglietti da visita, tesi di laurea pronte in poche ore, foto, quadri pop e magliette personalizzate. Porti il file, al resto pensiamo noi.</p>
+        <div class="cta">
+          <a class="btn" href="#servizi">Scopri i servizi</a>
+          <a class="btn ghost" href="https://shop.copiami.store" target="_blank" rel="noopener">Vai allo shop</a>
+        </div>
+      </div>
+      <div class="stack-pic" aria-label="Biglietti da visita, tesi rilegate e t-shirt Copiami">
+        <img class="p1" src="img/tesi.jpg" alt="Tre tesi di laurea rilegate con copertina e scritte in oro">
+        <img class="p2" src="img/biglietti.jpg" alt="Biglietti da visita Copiami">
+        <img class="p3" src="img/tshirt.jpg" alt="T-shirt personalizzata Copiami">
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div>
+    <span>Fotocopie</span><i></i><span>Scansioni</span><i></i><span>Volantini</span><i></i><span>Manifesti</span><i></i><span>Adesivi</span><i></i><span>Tesi</span><i></i><span>Rilegature</span><i></i><span>Foto</span><i></i><span>Arte</span><i></i><span>T-shirt</span><i></i>
+    <span>Fotocopie</span><i></i><span>Scansioni</span><i></i><span>Volantini</span><i></i><span>Manifesti</span><i></i><span>Adesivi</span><i></i><span>Tesi</span><i></i><span>Rilegature</span><i></i><span>Foto</span><i></i><span>Arte</span><i></i><span>T-shirt</span><i></i>
+  </div></div>
+
+  <section class="band" id="servizi">
+    <div class="wrap">
+      <div class="intro">
+        <h2 class="big">Cosa<br>facciamo</h2>
+        <p class="lead">Sei reparti, un solo bancone. Dalla fotocopia veloce al regalo su misura, ogni lavoro esce curato come se fosse il nostro.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="pic"><img src="img/biglietti.jpg" alt="Biglietti da visita stampati" loading="lazy"></div>
+          <ul class="list"><li>Fotocopie</li><li>Scansioni</li><li>Volantini</li><li>Biglietti da visita</li><li>Manifesti</li><li>Adesivi</li></ul>
+          <h3>Stampe</h3>
+        </article>
+        <article class="card">
+          <div class="pic"><img src="img/tesi.jpg" alt="Tesi di laurea rilegate" loading="lazy"></div>
+          <p>Stampa e rilegatura della tesi di laurea con copertina e scritte in oro. Pronte in poche ore.</p>
+          <h3>Tesi</h3>
+        </article>
+        <article class="card">
+          <div class="pic"><img src="img/rilegature.jpg" alt="Quaderno con rilegatura a spirale" loading="lazy"></div>
+          <ul class="list"><li>Dorso plastico</li><li>Coil</li><li>Metalliche</li></ul>
+          <h3>Rilegature</h3>
+        </article>
+        <article class="card">
+          <div class="pic"><img src="img/foto.jpg" alt="Stampe fotografiche in tre formati" loading="lazy"></div>
+          <ul class="list"><li>Stampe fotografiche</li><li>Foto ricordo</li><li>Poster personalizzati</li></ul>
+          <h3>Foto</h3>
+        </article>
+        <article class="card">
+          <div class="pic"><img src="img/arte.jpg" alt="Quadro pop dipinto a mano" loading="lazy"></div>
+          <ul class="list"><li>Quadri pop</li><li>Illustrazioni grafiche</li></ul>
+          <a class="more" href="https://shop.copiami.store" target="_blank" rel="noopener">Acquista sullo shop →</a>
+          <h3>Arte</h3>
+        </article>
+        <article class="card">
+          <div class="pic"><img src="img/tshirt.jpg" alt="T-shirt personalizzata" loading="lazy"></div>
+          <ul class="list"><li>Abbigliamento personalizzato</li><li>Personalizzazioni su misura</li></ul>
+          <a class="more" href="https://shop.copiami.store" target="_blank" rel="noopener">Acquista sullo shop →</a>
+          <h3>Extra</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tesi" id="tesi">
+    <div class="wrap tesi-in">
+      <div>
+        <p style="margin:0 0 10px;font-weight:600;letter-spacing:.04em">PRONTE IN POCHE ORE</p>
+        <h2 class="big">La tua tesi,<br>fatta bene.</h2>
+        <p class="lead" style="margin-top:22px">Hai scritto l'ultima riga? Mandaci il PDF: la stampiamo, la rileghiamo e la personalizziamo con le scritte in oro, così arrivi alla discussione tranquillo.</p>
+        <ul class="checks">
+          <li>Copertine in più colori e finiture</li>
+          <li>Scritte e logo dell'università in oro</li>
+          <li>Controllo del file prima della stampa</li>
+          <li>Ritiro in giornata</li>
+        </ul>
+        <a class="btn" href="#contatti">Prenota la tua tesi</a>
+      </div>
+      <div class="pic"><img src="img/tesi.jpg" alt="Tesi di laurea rilegate in bianco, bordeaux e lilla" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="band" id="come">
+    <div class="wrap">
+      <h2 class="big">Come<br>funziona</h2>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Mandaci il file</h3><p>In negozio con una chiavetta oppure in anticipo via email.</p></div>
+        <div class="step"><div class="n">2</div><h3>Scegli come lo vuoi</h3><p>Carta, formato, finitura e rilegatura: ti consigliamo noi la soluzione giusta.</p></div>
+        <div class="step"><div class="n">3</div><h3>Passa a ritirarlo</h3><p>Ti avvisiamo appena è pronto. Per tante lavorazioni bastano poche ore.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contatti" style="border-top:1px solid var(--line)">
+    <div class="wrap contact">
+      <div>
+        <h2 class="big">Passa<br>a trovarci</h2>
+        <p class="lead" style="margin-top:22px">Hai un lavoro da stampare o un'idea da personalizzare? Scrivici o vieni in negozio: ti facciamo un preventivo al volo.</p>
+        <div class="cta" style="margin-top:28px">
+          <a class="btn" href="https://shop.copiami.store" target="_blank" rel="noopener">Visita lo shop online</a>
+          <a class="btn ghost" href="https://www.instagram.com/copiamistore/" target="_blank" rel="noopener">Scrivici su Instagram</a>
+        </div>
+      </div>
+      <div class="info">
+        <dl>
+          <div><dt>Indirizzo</dt><dd>Via Volturno, 50<br>43125 Parma<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Volturno+50+43125+Parma" target="_blank" rel="noopener">Apri in Google Maps →</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@copiami.store">info@copiami.store</a></dd></div>
+          <div><dt>Shop online</dt><dd><a href="https://shop.copiami.store" target="_blank" rel="noopener">shop.copiami.store</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/copiamistore/" target="_blank" rel="noopener">@copiamistore</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="wm" viewBox="23.5 64.5 113 30.5" role="img" aria-label="Copiami"><g fill="#fff"><g>
+    <polygon points="85.13 84.08 82.04 84.1 82.27 81.77 82.26 68.38 82.03 66.01 85.14 66.01 84.92 68.17 84.91 81.36 85.13 84.08"/>
+    <g>
+      <path d="M92.27,80.78l3.32-3.38c.4-.4.76-.83,1.23-1.12.59-.37,1.39-.38,1.89.1l1.3,1.26c-.75.05-1.3.27-1.86.68-1.92,1.38-3.14,3.57-5.28,5.05-1.13.78-2.5.99-3.71.32-.81-.45-1.25-1.31-1.33-2.25-.22-2.31,1.51-5.03,2.87-7s2.65-4,3.74-6.18c.33-.75.57-1.43.75-2.25h3.07s6.56,15.74,6.56,15.74l1.17,2.34h-3.07s-6.63-15.89-6.63-15.89l-.86-1.73c-.42,1.34-.83,2.48-1.49,3.62l-2.49,4.27c-1.09,1.88-2.6,4.34-2.38,6.37.08.74.67,1.21,1.41,1.05.65-.14,1.3-.47,1.81-.99Z"/>
+      <g>
+        <path d="M126.15,82.15l-2.99-15.37-5.43,17.12-5.43-17.12-2.49,12.95c-.21,1.49-.1,2.83.22,4.36h-1.65s.83-3.11.83-3.11l2.89-14.96h2.66s4.13,13.24,4.13,13.24l4.14-13.24h2.65s3.02,15.61,3.02,15.61l.67,2.47h-3.09s-.13-1.94-.13-1.94Z"/>
+        <polygon points="134.86 84.09 131.75 84.09 131.98 81.67 131.99 69.09 131.75 66.01 134.87 66.01 134.62 68.38 134.63 81.57 134.86 84.09"/>
+      </g>
+    </g>
+    <g>
+      <path d="M75.33,73.93c1.51-.79,1.85-3.18,1.35-4.99-.28-1-.96-1.68-1.9-2.11-.72-.24-1.5-.45-2.29-.45l-4.45-.02v14.79s.23,2.94.23,2.94h-3.1s.21-2.53.21-2.53v-12.98s-.22-2.58-.22-2.58h9.53c1.01.01,1.98.31,2.82.76,1.48.78,2.24,2.22,2.24,3.86s-.76,2.95-2.21,3.69c-.93.48-1.96.69-2.99,1l-2.66.81c-.87.26-1.49.87-2.03,1.61.12-.72.63-1.14,1.15-1.57l2.5-1.28,1.81-.94Z"/>
+      <g>
+        <path d="M32.47,68.21c-2.42-.34-5.01-.13-5.43,2.48-.36,2.18-.09,4.41.94,6.41,1.69,3.24,5.22,5.17,8.84,4.82,2.7-.26,4.92-1.91,5.95-4.38.06-.13.25-.22.41-.16-1.25,3.64-4.06,6.21-7.92,6.66-5.5.63-10.23-3.69-10.13-9.15.1-5.44,4.87-9.51,10.37-8.82l4.76.41c1,.09,1.92-.07,2.91-.38l-.65,1.96c-.23.7-.79,1.11-1.57,1.12-1.15.02-2.3-.09-3.46-.26l-5.03-.71Z"/>
+        <g>
+          <path d="M62.91,75.05c0,4.99-4.05,9.04-9.04,9.04s-9.04-4.05-9.04-9.04,4.05-9.04,9.04-9.04,9.04,4.05,9.04,9.04ZM56.2,83.03c2.21-.08,3.93-1.47,4.57-3.49,1.69-5.32-3.18-12.26-8.81-12.47-2.24-.08-4.16,1.17-4.92,3.26-.48,1.31-.54,2.66-.27,4.07.62,3.22,2.65,6.04,5.51,7.64,1.21.68,2.48,1.04,3.91.99Z"/>
+          <path d="M52.09,77.35c.79,1.09,1.73,1.86,2.95,2.13,1.31.29,2.44-.5,2.6-1.83.14-1.2-.21-2.32-.93-3.36l.49-.42c.81,1.17,1.26,2.48,1.07,3.88-.24,1.7-1.72,2.71-3.39,2.34-1.38-.31-2.49-1.18-3.32-2.38l.54-.35Z"/>
+          <path d="M52.85,70.87c.6-.38,2.06,1.67,1.56,1.98-.61.38-2.08-1.65-1.56-1.98Z"/>
+          <path d="M50.41,72.87c.99.55,1.46,1.71,1.14,1.92-.46.31-1.77-1.05-1.59-1.82.02-.1.35-.16.44-.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g>
+    <path d="M25.15,94.01l2.29-4.2h.52l2.29,4.2h-.56l-2.11-3.94h.21l-2.11,3.94h-.55ZM26.05,92.89l.16-.36h2.92l.16.36h-3.23Z"/>
+    <path d="M32.96,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M38.79,94.01v-4.2h3.44v.38h-2.91v3.43h3.02v.38h-3.55ZM39.26,92.07v-.38h2.65v.38h-2.65Z"/>
+    <path d="M44.64,94.01l-1.69-4.2h.54l1.58,3.95h-.27l1.63-3.95h.49l1.61,3.95h-.26l1.6-3.95h.51l-1.69,4.2h-.56l-1.54-3.75h.14l-1.55,3.75h-.55Z"/>
+    <path d="M55.52,94.05c-.38,0-.73-.05-1.05-.16-.32-.11-.6-.25-.83-.45-.23-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.49.55-.68c.24-.19.51-.34.83-.45.32-.11.67-.16,1.05-.16s.7.05,1.02.15c.32.1.59.25.81.46l-.34.28c-.21-.18-.43-.3-.68-.38-.25-.08-.52-.12-.8-.12-.3,0-.58.04-.84.13s-.48.21-.67.37-.34.34-.45.55-.16.44-.16.69.05.48.16.69.26.39.45.55c.19.16.42.28.67.37s.54.13.84.13.55-.04.8-.12c.25-.08.48-.21.68-.38l.34.28c-.22.2-.49.36-.81.46-.32.1-.66.16-1.03.16Z"/>
+    <path d="M60.36,94.05c-.38,0-.73-.05-1.05-.16-.32-.11-.6-.26-.84-.45-.24-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.48.55-.68.51-.34.83-.45c.32-.11.67-.16,1.05-.16s.73.05,1.05.16c.32.11.6.25.83.45.24.19.42.42.55.68s.2.54.2.85-.07.59-.2.85-.32.49-.55.68c-.24.19-.51.34-.83.45-.32.11-.67.16-1.05.16ZM60.36,93.65c.3,0,.58-.04.83-.13.26-.09.48-.21.67-.37.19-.16.34-.34.44-.55s.16-.44.16-.69-.05-.48-.16-.69-.25-.39-.44-.55c-.19-.16-.41-.28-.67-.37-.26-.09-.53-.13-.83-.13s-.58.04-.84.13c-.26.09-.48.21-.67.37-.19.16-.34.34-.44.55s-.16.44-.16.69.05.48.16.69.25.4.44.55c.19.16.42.28.67.37.26.09.54.13.84.13Z"/>
+    <path d="M64.18,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M72.18,94.05c-.38,0-.73-.05-1.05-.16-.32-.11-.6-.25-.83-.45-.23-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.49.55-.68c.24-.19.51-.34.83-.45.32-.11.67-.16,1.05-.16s.7.05,1.02.15c.32.1.59.25.81.46l-.34.28c-.21-.18-.43-.3-.68-.38-.25-.08-.52-.12-.8-.12-.3,0-.58.04-.84.13s-.48.21-.67.37-.34.34-.45.55-.16.44-.16.69.05.48.16.69.26.39.45.55c.19.16.42.28.67.37s.54.13.84.13.55-.04.8-.12c.25-.08.48-.21.68-.38l.34.28c-.22.2-.49.36-.81.46-.32.1-.66.16-1.03.16Z"/>
+    <path d="M75.08,94.01v-4.2h3.44v.38h-2.91v3.43h3.02v.38h-3.55ZM75.55,92.07v-.38h2.65v.38h-2.65Z"/>
+    <path d="M79.87,94.01v-4.2h1.88c.42,0,.79.06,1.1.17.31.11.54.28.71.49.17.21.25.47.25.78s-.08.55-.25.76c-.16.21-.4.38-.71.5s-.67.17-1.1.17h-1.58l.24-.21v1.54h-.53ZM80.4,92.51l-.24-.22h1.57c.5,0,.88-.09,1.14-.27.26-.18.39-.44.39-.77s-.13-.6-.39-.78c-.26-.18-.64-.28-1.14-.28h-1.57l.24-.21v2.53Z"/>
+    <path d="M85.71,94.01v-3.82h-1.76v-.38h4.05v.38h-1.76v3.82h-.53Z"/>
+    <path d="M90.73,94.01v-4.2h.53v4.2h-.53Z"/>
+    <path d="M92.89,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M100.59,94.01v-4.2h1.88c.42,0,.79.06,1.1.17.31.11.54.28.71.49.17.21.25.47.25.78s-.08.55-.25.76c-.16.21-.4.38-.71.5s-.67.17-1.1.17h-1.58l.24-.21v1.54h-.53ZM101.12,92.51l-.24-.22h1.57c.5,0,.88-.09,1.14-.27.26-.18.39-.44.39-.77s-.13-.6-.39-.78c-.26-.18-.64-.28-1.14-.28h-1.57l.24-.21v2.53Z"/>
+    <path d="M105.66,94.01v-4.2h1.88c.63,0,1.13.13,1.5.38.37.25.55.61.55,1.06,0,.3-.08.55-.25.76-.16.21-.4.38-.71.49s-.67.17-1.1.17h-1.58l.24-.2v1.54h-.53ZM106.19,92.51l-.24-.21h1.57c.5,0,.88-.09,1.14-.28.26-.18.39-.44.39-.77s-.13-.6-.39-.78c-.26-.18-.64-.28-1.14-.28h-1.57l.24-.21v2.53ZM109.08,94.01l-1.29-1.52h.57l1.3,1.52h-.58Z"/>
+    <path d="M110.84,94.01v-4.2h.53v4.2h-.53Z"/>
+    <path d="M113,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M119.8,94.01v-3.82h-1.76v-.38h4.05v.38h-1.76v3.82h-.53Z"/>
+    <path d="M122.93,94.01v-4.2h.53v4.2h-.53Z"/>
+    <path d="M125.1,94.01v-4.2h.44l3.46,3.65h-.23v-3.65h.52v4.2h-.44l-3.45-3.65h.23v3.65h-.53Z"/>
+    <path d="M133.12,94.05c-.38,0-.73-.05-1.06-.16-.32-.11-.6-.25-.84-.45-.24-.19-.42-.42-.55-.68s-.2-.54-.2-.85.07-.59.2-.85.32-.49.55-.68c.24-.19.52-.34.84-.45.32-.11.67-.16,1.06-.16s.73.05,1.05.15c.32.1.59.25.81.46l-.33.28c-.21-.18-.44-.3-.7-.38-.25-.08-.53-.11-.82-.11-.31,0-.6.04-.86.13-.26.09-.49.21-.68.37s-.34.34-.45.55-.16.44-.16.69.05.48.16.69.26.4.45.55c.19.16.42.28.68.37.26.09.54.13.85.13.29,0,.56-.04.81-.11.26-.07.49-.19.71-.37l.3.34c-.24.18-.52.31-.84.4-.32.09-.65.13-1,.13ZM134.96,93.51l-.51-.05v-1.55h.51v1.6Z"/>
+  </g></g></svg>
+    <span><a href="https://shop.copiami.store" target="_blank" rel="noopener">shop.copiami.store</a> · © 2026 Copiami. Tutti i diritti riservati.</span>
+  </div>
+</footer>
+</body>
+</html>
